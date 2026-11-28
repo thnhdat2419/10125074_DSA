@@ -22,10 +22,11 @@ Danh sách bài tập:
 ```text
 Nhap bieu thuc: (a + b) * [c - d]
 Bieu thuc hop le
+```
+
 ### BÀI 2: LỊCH SỬ TRÌNH DUYỆT WEB
 ```text
 Nhap trang web ban dau: google.com
-
 Trang hien tai: google.com
 Chon: 1
 Nhap dia chi trang web: facebook.com
