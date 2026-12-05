@@ -1,3 +1,14 @@
+# Buổi 2 – DanhSach
+
+Họ tên: Đặng Thành Đạt · MSV: 10125074
+
+## Bài đã làm
+
+Bài 1, 2, 3, 4, 5, 6, 7
+
+## Cách chạy
+
+dotnet run --project Buoi2_DanhSach
 
 ## BÀI 1:
 
