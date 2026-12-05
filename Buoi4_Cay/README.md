@@ -1,4 +1,16 @@
+# Buổi 06 – Cây nhị phân
 
+Họ tên: Đặng Thành Đạt · MSV: 10125074
+
+## Bài đã làm
+
+Bài 1, 2, 3, 4, 5, 6, 7, 8
+
+## Cách chạy
+
+dotnet run --project Buoi4_Cay
+
+## Kết quả chạy
 ```text
 BAI 1: DEM SO NUT
 So nut tren cay: 9
