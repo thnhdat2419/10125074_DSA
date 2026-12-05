@@ -1,3 +1,15 @@
+# Buổi 1 – DeQuy
+
+Họ tên: Đặng Thành Đạt · MSV: 10125074
+
+## Bài đã làm
+
+Bài 1, 2, 3, 4, 5, 6, 7, 8
+
+## Cách chạy
+
+dotnet run --project Buoi1_DeQuy
+
 === BAI 1 ===
 Nhap so nguyen duong n: 3
 Tong tu 1 den 3 la: 6
