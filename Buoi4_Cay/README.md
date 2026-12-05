@@ -1,4 +1,4 @@
-# Buổi 06 – Cây nhị phân
+# Buổi 4 – Cây nhị phân
 
 Họ tên: Đặng Thành Đạt · MSV: 10125074
 
