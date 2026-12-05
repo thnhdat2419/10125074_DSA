@@ -1,22 +1,16 @@
 
-# BUỔI 03: STACK VÀ QUEUE
+# Buổi 03 – StackvaQueue
 
-## 1. GIỚI THIỆU
+Họ tên: Đặng Thành Đạt · MSV: 10125074
 
-Buổi 03 gồm 6 bài tập về cấu trúc dữ liệu Stack và Queue, được viết bằng ngôn ngữ lập trình C#.
+## Bài đã làm
 
-Danh sách bài tập:
+Bài 1, 2, 3, 4, 5, 6,
 
-- Bài 1: Kiểm tra dấu ngoặc trong biểu thức.
-- Bài 2: Mô phỏng lịch sử trình duyệt web.
-- Bài 3: Mô phỏng Function Call Stack.
-- Bài 4: Mô phỏng hệ thống in ấn.
-- Bài 5: Mô phỏng đường truyền dữ liệu mạng.
-- Bài 6: Quản lý hàng đợi khách hàng.
+## Cách chạy
 
----
+dotnet run --project Buoi3_StackvaQueue
 
-## 2. KẾT QUẢ CHẠY CHƯƠNG TRÌNH
 
 ### BÀI 1: KIỂM TRA DẤU NGO
 ```text
