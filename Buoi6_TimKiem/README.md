@@ -8,7 +8,7 @@ Bài 1, 2
 
 ## Cách chạy
 
-dotnet run --project Buoi6_
+dotnet run --project Buoi6_TimKiem
 
 ## Kết quả chạy
 
