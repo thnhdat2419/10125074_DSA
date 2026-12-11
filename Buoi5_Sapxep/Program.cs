@@ -114,11 +114,11 @@ class BT_Chuong7
     {
         DSSinhVien a = new DSSinhVien();
 
-        a.ThemSV(new SinhVien("SV01", "Tran Van B", 7, 8, 9));
-        a.ThemSV(new SinhVien("SV02", "Le Thi C", 6, 7, 5));
-        a.ThemSV(new SinhVien("SV03", "Nguyen Van A", 9, 9, 8));
-        a.ThemSV(new SinhVien("SV04", "Pham Van D", 5, 6, 8));
-        a.ThemSV(new SinhVien("SV05", "Hoang Thi E", 8, 7, 7));
+        a.ThemSV(new SinhVien("SV01", "Tran Van Binh", 7, 8, 9));
+        a.ThemSV(new SinhVien("SV02", "Giang Anh Quang", 6, 7, 5));
+        a.ThemSV(new SinhVien("SV03", "Le Chi Truong", 9, 9, 8));
+        a.ThemSV(new SinhVien("SV04", "Nguyen Tuan Linh", 5, 6, 8));
+        a.ThemSV(new SinhVien("SV05", "Giang Minh Thuy", 8, 7, 7));
 
         return a;
     }
