@@ -49,6 +49,3 @@ Tim sinh vien SV03:
 SV03 - Pham Thu Ha - 8,5
 ```
 
-
-- Bài 1 sử dụng tìm kiếm tuần tự để tìm thông tin, Bubble Sort để sắp xếp danh bạ và tìm kiếm nhị phân để tìm tên.
-- Bài 2 sử dụng cây BST để quản lý sinh viên theo mã. Duyệt LNR giúp hiển thị danh sách theo thứ tự mã sinh viên tăng dần.
